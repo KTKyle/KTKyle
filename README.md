@@ -1,5 +1,5 @@
 # 💫 About Me:
-I am currently working on a RAG-backed multi-agent persona simulation platform where users create personas, attach memory/documents to them, run product feedback experiments across multiple personas, and analyze the results with dashboards, evaluation metrics, and classic ML.<br>I am looking to collaborate with anyone with deep ambitions that want to build fun and impactful solutions<br>I am a rising Junior in college at WPI who wants to work in the SWE/ML field in the future
+I am a rising Junior in college at WPI who wants to work in the SWE/ML field in the future<br>I am looking to collaborate with anyone with deep ambitions that want to build fun and impactful solutions
 
 
 ## 🌐 Socials:
